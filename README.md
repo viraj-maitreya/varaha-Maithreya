@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @varaha-Maithreya
 - 👀 I’m interested in Robotics, AI
-- 💞️ I’m looking to collaborate on computer vision applications, Artificial Intelligence
 - 📫 reach me on LinkedIn (https://www.linkedin.com/in/varaha-maithreya-51aa5a92)
 
 <!---
